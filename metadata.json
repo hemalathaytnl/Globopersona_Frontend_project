@@ -1,0 +1,9 @@
+
+{
+  "name": "Globopersona",
+  "description": "A premium email marketing and automation platform designed for high-conversion campaigns and seamless contact management.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
